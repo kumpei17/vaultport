@@ -13,18 +13,26 @@ It is a local, deterministic CLI: it does not upload notes or call an AI service
 
 ## Quick start
 
+v0.1 is available from source while npm distribution is prepared:
+
 ```sh
-npx vaultport check /path/to/vault
-npx vaultport check /path/to/vault --format json
+git clone https://github.com/kumpei17/vaultport.git
+cd vaultport
+npm ci
+npm run build
+node dist/cli.js check /path/to/vault
+node dist/cli.js check /path/to/vault --format json
 ```
 
 Exit code `1` means the report contains errors; `2` means invalid CLI input or an unreadable vault.
 
 ## CI
 
-```yaml
-- run: npx vaultport check . --format json
+```sh
+node /path/to/vaultport/dist/cli.js check . --format json
 ```
+
+The npm package and a standalone GitHub Action are planned after the first source-release feedback cycle.
 
 ## Scope
 
