@@ -1,0 +1,23 @@
+{
+  "name": "vaultport",
+  "version": "0.1.0",
+  "description": "Portable Obsidian and Markdown vault checks for CI.",
+  "type": "module",
+  "bin": {
+    "vaultport": "./dist/cli.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "keywords": ["obsidian", "markdown", "vault", "ci", "portable"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

@@ -1,0 +1,9 @@
+name: Bug report
+description: Report an incorrect vault finding.
+body:
+  - type: textarea
+    attributes:
+      label: Command and output
+      description: Remove private note content before submitting.
+    validations:
+      required: true
